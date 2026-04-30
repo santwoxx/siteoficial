@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Fredoka:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Fredoka', cursive;
+  
+  --color-soft-pink: #FFF0F5;
+  --color-soft-blue: #E0F2F1;
+  --color-soft-yellow: #FFF9C4;
+  --color-pastel-pink: #F8BBD0;
+  --color-pastel-blue: #B3E5FC;
+  --color-pastel-yellow: #FFF59D;
+}
+
+@layer base {
+  body {
+    @apply bg-soft-pink/30 text-slate-800 font-sans antialiased;
+  }
+}
+
+.clouds-bg {
+  background-image: radial-gradient(circle at 20% 30%, white 0%, transparent 40%),
+                    radial-gradient(circle at 80% 20%, white 0%, transparent 30%),
+                    radial-gradient(circle at 50% 70%, white 0%, transparent 50%);
+}
